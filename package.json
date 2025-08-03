@@ -4,7 +4,7 @@
   "scripts": {
     "build": "turbo run build",
     "clean": "turbo run clean",
-    "dev": "turbo run dev",
+    "dev": "turbo run dev --concurrency=20",
     "format": "prettier --write \"**/*.{ts,tsx,md}\"",
     "lint": "turbo run lint",
     "test": "turbo run test",
@@ -16,10 +16,11 @@
     "generate": "turbo run generate"
   },
   "devDependencies": {
-    "prettier": "^3.6.0",
-    "turbo": "^2.5.5",
+    "prettier": "^3.6.2",
+    "prisma": "latest",
     "tsx": "4.19.1",
-    "prisma": "latest"
+    "turbo": "^2.5.5",
+    "prettier-plugin-tailwindcss": "^0.6.11"
   },
   "dependencies": {
     "@prisma/client": "latest"
